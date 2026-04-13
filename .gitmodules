@@ -1,0 +1,6 @@
+[submodule "float-runner.nvim"]
+	path = float-runner.nvim
+	url = git@github.com:ozaydincan/float-runner.nvim.git
+[submodule "split-pane.nvim"]
+	path = split-pane.nvim
+	url = git@github.com:ozaydincan/split-pane.nvim.git
